@@ -14,10 +14,12 @@ The current subpackage contains the interface Save. It should be used for any ki
 factorySave creates a save of all user data such as items, contracts and messages.
 
 ### impl
-Some classes in this subpackage are decorators. Any kind of data wished to be resilient has its own decorator class which is an extension of SaveDecorator. 
+Some classes in this subpackage are decorators. Any kind of data wished to be resilient has its own decorator class which is an extension of SaveDecorator.
+This package enables a save to be exported into a file.
 
 
-Here is an UML diagram of the current Resilience module :
+
+Here are UML diagrams of the current Resilience module :
 
 ![](https://image.ibb.co/cngxL6/decorator3.png)
 

@@ -8,16 +8,15 @@ and decrypted upon receival.
  
 
 ### api
-The current subpackage contains the interface Save. It should be used for any kind resilient data.
+The current subpackage contains the interface Save. It should be used for any kind of resilient data. 
 
 ### factory
-factorySave creates a save of all user data such as items, contracts and messages.
+SaveFactory creates a save of all user data such as items, contracts and messages.
+SaveFileManager enables a save to be exported into a file.
 
 ### impl
 Some classes in this subpackage are decorators. Any kind of data wished to be resilient has its own decorator class which is an extension of SaveDecorator.
-This package enables a save to be exported into a file.
-
-
+SaveFileManager takes a save and a file path and loads the save's content into the given file.
 
 Here are UML diagrams of the current Resilience module :
 

@@ -1,5 +1,3 @@
-# **Module:Resilience**
-
 ### Role:
 The aim of this module is for users to gain access to the public data of any other user whether its publisher is online or offline. A user should also be able to retrieve its personal data on any device.
 

@@ -16,7 +16,11 @@ User profiles, their items, and all other entities should be replicated at all t
 
 ## Contact us:
 STURGIS Raphael : raphael.sturgis@etu-univ.amu.fr
+
 FORWARD Joël : joel.forward@etu-univ.amu.fr
+
 VARIN Victor : victor.varin@etu-univ.amu.fr
+
 AYARI Makrame : makrame.ayari@etu-univ.amu.fr
+
 

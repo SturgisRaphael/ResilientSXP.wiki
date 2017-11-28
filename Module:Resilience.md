@@ -1,6 +1,6 @@
-**Module:Resilience**
+# **Module:Resilience**
 
-Role:
+### Role:
 The aim of this module is for users to gain access to the public data of any other user whether 
 its publisher is online or offline. A user should also be able to retrieve its personal data on any device.
 
@@ -10,12 +10,15 @@ five other peers. For security purposes, a save has to be encrypted before being
 and decrypted upon receival. 
  
 
-**api**
+### api
 The current subpackage contains the interface Save. It should be used for any kind resilient data.
 
-**factory**
+### factory
 factorySave creates a save of all user data such as items, contracts and messages.
 
-**impl**
+### impl
 Most of the classes in this subpackage are decorators. Any kind of data wished to be resilient has 
-its own decorator class which is an extension of SaveDecorator. 
+its own decorator class which is an extension of SaveDecorator.
+
+
+Here is an UML diagram of the current Resilience module :

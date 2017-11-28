@@ -10,9 +10,7 @@ The SXP software is a P2P client on which everyone can: create a profile, publis
 
 In computer science, resilience is the ability of a system to continue operating in the event of a breakdown or extreme stress
 
-Say I am a regular user of SXP and I publish several offers and demands. But then I shut down my computer. Is everything gone invisible to the rest of the network? Worse, say that I loose my computer. Is everything lost forever?
-The module resilience is used by **controller/manager/**ResilienceManagerDecorator in order to enforce replication mecanisms, so that this does not happen.
-User profiles, their items, and all other entities should be replicated at all times.
+Say I am a regular user of SXP and I publish several offers and demands. But then I shut down my computer. Is everything gone invisible to the rest of the network? Worse, say that I loose my computer.
 
 ## Contact us:
 > STURGIS Raphael : raphael.sturgis@etu-univ.amu.fr

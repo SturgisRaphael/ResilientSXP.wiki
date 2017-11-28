@@ -1,4 +1,4 @@
-**# Welcome to the ResilientSXP wiki!**
+# Welcome to the ResilientSXP wiki!
 
 _The ResilientSXP Wiki page will help you understand the implementation of the Resilient Module on the SXP Project._
 

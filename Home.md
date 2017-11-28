@@ -2,11 +2,11 @@
 
 _The ResilientSXP Wiki page will help you understand the implementation of the Resilient Module on the SXP Project._
 
-## Secure eXchange Protocol:
+# Secure eXchange Protocol:
 
 The SXP software is a P2P client on which everyone can: create a profile, publish offers, make requests etc. This project is divided into 6 very independent modules. Our project group is working on the resilience module.
 
-### Resilience: 
+# Resilience: 
 
 In computer science, resilience is the ability of a system to continue operating in the event of a breakdown or extreme stress
 

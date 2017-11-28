@@ -1,1 +1,1 @@
-![](![](https://image.ibb.co/cngxL6/decorator3.png))
+![](https://image.ibb.co/cngxL6/decorator3.png)

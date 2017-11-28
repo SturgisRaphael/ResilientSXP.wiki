@@ -20,6 +20,6 @@ SaveFileManager takes a save and a file path and loads the save's content into t
 
 Here are UML diagrams of the current Resilience module :
 
-![](https://image.ibb.co/cngxL6/decorator3.png)
+![](https://image.ibb.co/gYhhL6/decorator5.png)
 
 ![](https://image.ibb.co/mibTA6/decorator31.png)

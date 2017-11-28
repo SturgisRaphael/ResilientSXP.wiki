@@ -1,8 +1,7 @@
 __# **Module:Resilience**
 
 ### Role:
-The aim of this module is for users to gain access to the public data of any other user whether 
-its publisher is online or offline. A user should also be able to retrieve its personal data on any device.
+The aim of this module is for users to gain access to the public data of any other user whether its publisher is online or offline. A user should also be able to retrieve its personal data on any device.
 
 
 This module should provide a way to store all local user data in a save and send it to 
@@ -17,9 +16,11 @@ The current subpackage contains the interface Save. It should be used for any ki
 factorySave creates a save of all user data such as items, contracts and messages.
 
 ### impl
-Most of the classes in this subpackage are decorators. Any kind of data wished to be resilient has 
-its own decorator class which is an extension of SaveDecorator.
+Some classes in this subpackage are decorators. Any kind of data wished to be resilient has its own decorator class which is an extension of SaveDecorator. 
 
 
 Here is an UML diagram of the current Resilience module :
+
+![](https://image.ibb.co/cngxL6/decorator3.png)
+
 ![](https://image.ibb.co/mibTA6/decorator31.png)

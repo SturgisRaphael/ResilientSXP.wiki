@@ -1,4 +1,4 @@
-# **Module:Resilience**
+__# **Module:Resilience**
 
 ### Role:
 The aim of this module is for users to gain access to the public data of any other user whether 
@@ -22,3 +22,4 @@ its own decorator class which is an extension of SaveDecorator.
 
 
 Here is an UML diagram of the current Resilience module :
+![](https://image.ibb.co/mibTA6/decorator31.png)

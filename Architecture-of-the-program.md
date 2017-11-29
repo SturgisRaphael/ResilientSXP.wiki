@@ -6,6 +6,8 @@ We used the design pattern:
 
 # UML: 
 
+Here are UML diagrams of the current Resilience module :
+
 ![](https://image.ibb.co/gYhhL6/decorator5.png)
 
 ![](https://image.ibb.co/mibTA6/decorator31.png)

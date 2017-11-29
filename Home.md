@@ -1,6 +1,6 @@
 # Welcome to the ResilientSXP wiki!
 
-_The ResilientSXP Wiki page will help you understand the implementation of the Resilient Module on the SXP Project._
+_The ResilientSXP Wiki page will help you to understand the implementation of the Resilient Module on the SXP Project._
 
 # Secure eXchange Protocol:
 

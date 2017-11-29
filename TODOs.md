@@ -15,6 +15,10 @@ There are several strategies that may be implemented. For instance, we could cho
 
 Create an interface to create a save manually and load a save from the network.
 
+# Improve the Fiability of the code
+
+The read functions (and Parse...) in the save class are not tolerant of badly Formated Files. These kind of files will cause the program to crash.
+
 # Implementation of automatic transmission of saves:
 
 Create a save on a regular basis and transmit it on the network.

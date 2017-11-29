@@ -18,7 +18,7 @@ Once you request your save, all the peers that have a copy will send it back to 
 Once you receive all the saves, you will find the most recent one and load it.
 
 ## Cons of this method:
-Having saving files will lead to many security issues, it doesn't provide any resilience after the disconnection of the user, it only allows the user to get his data back and it isn't what is expected.
+Having saving files will lead to many security issues, it doesn't provide any resilience after the disconnection of the user, it only allows the user to get his data back and it isn't what is expected by the project sxp.
 
 
 ## Contact us:

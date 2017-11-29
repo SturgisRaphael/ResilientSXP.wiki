@@ -13,12 +13,12 @@ In computer science, resilience is the ability of a system to continue operating
 Say I am a regular user of SXP and I publish several offers and demands. But then I shut down my computer. Is everything gone invisible to the rest of the network? Worse, say that I loose my computer.
 
 ## Contact us:
-> STURGIS Raphael : raphael.sturgis@etu-univ.amu.fr
+> STURGIS Raphael - raphael.sturgis@etu-univ.amu.fr
 
-> FORWARD Joël : joel.forward@etu-univ.amu.fr
+> FORWARD Joël - joel.forward@etu-univ.amu.fr
 
-> VARIN Victor : victor.varin@etu-univ.amu.fr
+> VARIN Victor - victor.varin@etu-univ.amu.fr
 
-> AYARI Makrame : makrame.ayari@etu-univ.amu.fr
+> AYARI Makrame - makrame.ayari@etu-univ.amu.fr
 
 

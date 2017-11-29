@@ -1,5 +1,5 @@
 # Install for Ubuntu 16.04 LTS
-## Install git
+## Install git:
 
 ```
 sudo apt-get install git  
@@ -13,14 +13,14 @@ git config --global push.default simple
 git config --list
 ```
 
-## Clone SXP
+## Clone SXP:
 
 ```
 git clone https://github.com/pja35/SXP.git
 ```
   
 
-## Install compiler tools
+## Install compiler tools:
 ```
 sudo apt-get install default-jdk  
 sudo apt-get install nodejs-legacy  
@@ -29,14 +29,14 @@ sudo apt-get install gradle
 sudo npm install electron-packager -g
 ```
 
-## Install GUI
+## Install GUI:
 ```
 cd src/main/js/
 electron-packager . SXP --platform=linux --arch=x64 --version=1.2.3
 ```
 
 (if electron-packager is not available see alternative way of running the GUI below)
-## Install Backend
+## Install Backend:
 
 ```
 cd ~/git/SXP  
@@ -44,14 +44,14 @@ gradle build
 ```
 
 (some tests may fail, not a catastrophy, gradle run will still work)
-## Launch GUI
+## Launch GUI:
 
 ```
 cd src/main/js/SXP-linux-x64  
 ./SXP
 ```
 
-Alternative way
+Alternative way:
 
 First:
 
@@ -63,13 +63,13 @@ google-chrome --disable-web-security --user-data-dir html/index.html
 Then:
 
 Open a new tab and browse the ```https://localhost:8081``` web page. A warning should be displayed indicating that the connection is not secure. Click on ```Advanced parameters``` and ```Continue to localhost```. Chrome is now trusting the SXP self-signed certificate. You can close the tab and continue to browse SXP files.
-## Launch Backend
+## Launch Backend:
 
 ```
 gradle run
 ```
 
-## Install for MacOS
+## Install for MacOS:
 
 Use macport instead of apt-get. Slight modifications:
 
@@ -85,7 +85,7 @@ cd src/main/js/SXP-darwin-x64
 ./SXP.app
 ```
 
-## Install Windows
+## Install Windows:
 
 Download and install latest Github git client.
 

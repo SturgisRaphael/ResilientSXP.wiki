@@ -17,9 +17,3 @@ SaveFileManager enables a save to be exported into a file.
 # Implementation:
 Some classes in this subpackage are decorators. Any kind of data wished to be resilient has its own decorator class which is an extension of SaveDecorator.
 SaveFileManager takes a save and a file path and loads the save's content into the given file.
-
-Here are UML diagrams of the current Resilience module :
-
-![](https://image.ibb.co/gYhhL6/decorator5.png)
-
-![](https://image.ibb.co/mibTA6/decorator31.png)

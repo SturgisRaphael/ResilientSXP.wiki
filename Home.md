@@ -8,7 +8,7 @@ The SXP software (https://github.com/pja35/SXP/wiki) is a P2P client on which ev
 
 # Resilience: 
 
-In computer science, resilience is the ability of a system to continue operating in the event of a breakdown or extreme stress
+In computer science, resilience is the ability of a system to continue operating in the event of a breakdown or extreme stress.
 
 Say I am a regular user of SXP and I publish several offers and demands. But then I shut down my computer. Is everything gone invisible to the rest of the network? Worse, say that I loose my computer.
 
@@ -17,8 +17,8 @@ Our strategy is to create a save, then send this save into a string format to a 
 Once you request your save, all the peers that have a copy will send it back to you.
 Once you receive all the saves, you will find the most recent one and load it.
 
-## Cons of this method:
-Having saving files will lead to many security issues, it doesn't provide any resilience after the disconnection of the user, it only allows the user to get his data back and it isn't what is expected by the project sxp.
+## Problems with this method:
+Saving files will lead to many security issues, it does not provide any resilience after the disconnection of the user, it only allows the user to get his data back and it is not what is expected by the sxp project.
 
 
 ## Contact us:

@@ -14,9 +14,11 @@ Say I am a regular user of SXP and I publish several offers and demands. But the
 
 ## Method:
 Our strategy is to create a save, then send this save into a string format to a peer who will save it in a file.
+Once you request your save, all the peers that have a copy will send it back to you.
+Once you receive all the saves, you will find the most recent one and load it.
 
 ## Cons of this method:
-Having saving files will lead to a security issue, it doesn't provide the resilience after the disconnection of the user, it only allows the user to get his data back.
+Having saving files will lead to many security issues, it doesn't provide any resilience after the disconnection of the user, it only allows the user to get his data back and it isn't what is expected.
 
 
 ## Contact us:
